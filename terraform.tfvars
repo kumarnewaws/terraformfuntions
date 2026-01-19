@@ -1,0 +1,10 @@
+region             = "ap-south-1"
+vpc_cidr           = "172.28.0.0/16"
+vpc_name           = "Dev"
+PublicSubnet_CIDR  = ["172.28.1.0/24", "172.28.2.0/24", "172.28.3.0/24"]
+az                 = ["ap-south-1a", "ap-south-1b", "ap-south-1c"]
+PrivateSubnet_CIDR = ["172.28.10.0/24", "172.28.20.0/24", "172.28.30.0/24"]
+ami                = "ami-02b8269d5e85954ef"
+type               = "t3.micro"
+key                = "Desktop_key"
+env                = "dev"
